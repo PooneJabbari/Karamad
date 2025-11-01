@@ -38,7 +38,9 @@ export default function AccountCarousel() {
               key={index}
               onClick={() => emblaApi?.scrollTo(index)}
               className={`h-2 rounded-full transition-all ${
-                index === selectedIndex ? "w-6 bg-teal-700" : "w-2 bg-gray-300"
+                index === selectedIndex
+                  ? "w-6 bg-orange-500"
+                  : "w-2 bg-gray-300"
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />

@@ -1,10 +1,4 @@
-import {
-  CreditCard,
-  Clock,
-  CheckCircle,
-  RefreshCwIcon,
-  EyeIcon,
-} from "lucide-react";
+import { CreditCard, RefreshCwIcon, EyeIcon } from "lucide-react";
 import { VariantProps, cva } from "class-variance-authority";
 import content from "@/content.json";
 import { formatNumber } from "@/lib/utils";
@@ -16,7 +10,7 @@ interface AccountCardProps {
   balance: string;
   currency: string;
   balanceLabel: string;
-  backgroundColor: keyof VariantProps<typeof cardVariants>["color"];
+  backgroundColor: string;
 }
 
 const cardVariants = cva("rounded-2xl p-6 shadow-lg bg-gradient-to-br", {
@@ -32,22 +26,6 @@ const cardVariants = cva("rounded-2xl p-6 shadow-lg bg-gradient-to-br", {
   },
 });
 
-const badgeVariants = cva(
-  "w-8 h-8 rounded-lg flex items-center justify-center",
-  {
-    variants: {
-      color: {
-        teal: "bg-teal-600",
-        purple: "bg-purple-600",
-        gray: "bg-gray-600",
-      },
-    },
-    defaultVariants: {
-      color: "teal",
-    },
-  }
-);
-
 export default function AccountCard({
   bankName,
   accountType,
@@ -57,10 +35,12 @@ export default function AccountCard({
   balanceLabel,
   backgroundColor,
 }: AccountCardProps) {
+  const bgColor = backgroundColor as VariantProps<typeof cardVariants>["color"];
+
   return (
     <div
       className={cardVariants({
-        color: backgroundColor,
+        color: bgColor,
       })}
     >
       <div className="flex items-start justify-between mb-8">
