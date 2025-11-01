@@ -1,7 +1,7 @@
 {
-  "name": "Karamad",
-  "short_name": "Karamad",
-  "description": "Karamad PWA Application",
+  "name": "کارآمد",
+  "short_name": "کارآمد",
+  "description": "کارآمد - اپلیکیشن بانکداری دیجیتال",
   "theme_color": "#000000",
   "background_color": "#ffffff",
   "display": "standalone",

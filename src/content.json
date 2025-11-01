@@ -1,61 +1,90 @@
 {
+  "app": {
+    "name": "Karamad",
+    "title": "کارآمد",
+    "description": "کارآمد - اپلیکیشن بانکداری دیجیتال"
+  },
   "header": {
     "title": "حساب در آمد ویژه"
   },
-  "accountCard": {
-    "bankName": "کاشمند",
-    "accountType": "حساب در آمد ویژه",
-    "interestRate": "سود روز شمار و موثر ساله ۷۰٪ درصد",
-    "balance": "۸۱,۰۵۰,۰۰۰",
-    "currency": "ریال",
-    "balanceLabel": "موجودی"
-  },
+
+  "accountCards": [
+    {
+      "id": "1",
+      "bankName": "خاورمیانه",
+      "accountType": "حساب درآمد ویژه",
+      "interestRate": "سود روز شمار و موثر ساله 26 درصد",
+      "balance": "28500000",
+      "currency": "ریال",
+      "balanceLabel": "موجودی",
+      "backgroundColor": "teal"
+    },
+    {
+      "id": "2",
+      "bankName": "ملت",
+      "accountType": "حساب پس‌انداز",
+      "interestRate": "سود روز شمار و موثر ساله 50 درصد",
+      "balance": "45200000",
+      "currency": "ریال",
+      "balanceLabel": "موجودی",
+      "backgroundColor": "gray"
+    },
+    {
+      "id": "3",
+      "bankName": "پاسارگاد",
+      "accountType": "حساب جاری",
+      "interestRate": "بدون سود",
+      "balance": "12350000",
+      "currency": "ریال",
+      "balanceLabel": "موجودی",
+      "backgroundColor": "purple"
+    }
+  ],
   "actions": [
     {
       "id": "convert",
-      "label": "تبدیل",
-      "icon": "⚡",
-      "color": "orange"
+      "label": "تبدیل"
     },
     {
       "id": "bills",
-      "label": "قبوض",
-      "icon": "🛍️",
-      "color": "orange"
+      "label": "قبوض"
     },
     {
       "id": "purchase",
-      "label": "خرید",
-      "icon": "💳",
-      "color": "orange"
+      "label": "خرید"
     },
     {
       "id": "transactions",
-      "label": "تراکنش‌ها",
-      "icon": "🧾",
-      "color": "orange"
+      "label": "تراکنش‌ها"
     }
   ],
   "videoSection": {
     "title": "ویدیو آموزشی"
   },
+  "pages": {
+    "services": {
+      "title": "خدمات",
+      "description": "صفحه خدمات"
+    },
+    "messages": {
+      "title": "پیام‌ها",
+      "description": "صفحه پیام‌ها"
+    }
+  },
   "navigation": [
     {
       "id": "services",
       "label": "خدمات",
-      "icon": "grid",
       "path": "/services"
     },
     {
       "id": "messages",
       "label": "پیام‌ها",
-      "icon": "message",
       "path": "/messages"
     },
     {
       "id": "home",
       "label": "خانه",
-      "icon": "home",
       "path": "/"
     }
   ]
