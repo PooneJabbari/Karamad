@@ -42,16 +42,16 @@
   ],
   "actions": [
     {
-      "id": "convert",
-      "label": "تبدیل"
-    },
-    {
-      "id": "bills",
-      "label": "قبوض"
-    },
-    {
       "id": "purchase",
       "label": "خرید"
+    },
+    {
+      "id": "sell",
+      "label": "فروش"
+    },
+    {
+      "id": "convert",
+      "label": "تبدیل"
     },
     {
       "id": "transactions",

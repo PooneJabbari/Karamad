@@ -9,14 +9,13 @@ export default function Home() {
       <div className="space-y-6 py-4">
         <AccountCarousel />
 
-        <div className="grid grid-cols-4 gap-4 justify-items-center">
+        <div className="grid grid-cols-3 gap-4 justify-items-center">
           {content.actions.map((action) => (
             <ActionButton key={action.id} id={action.id} label={action.label} />
           ))}
         </div>
-
-        <VideoSection />
       </div>
+      <VideoSection />
     </div>
   );
 }
