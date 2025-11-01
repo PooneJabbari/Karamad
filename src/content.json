@@ -1,0 +1,62 @@
+{
+  "header": {
+    "title": "حساب در آمد ویژه"
+  },
+  "accountCard": {
+    "bankName": "کاشمند",
+    "accountType": "حساب در آمد ویژه",
+    "interestRate": "سود روز شمار و موثر ساله ۷۰٪ درصد",
+    "balance": "۸۱,۰۵۰,۰۰۰",
+    "currency": "ریال",
+    "balanceLabel": "موجودی"
+  },
+  "actions": [
+    {
+      "id": "convert",
+      "label": "تبدیل",
+      "icon": "⚡",
+      "color": "orange"
+    },
+    {
+      "id": "bills",
+      "label": "قبوض",
+      "icon": "🛍️",
+      "color": "orange"
+    },
+    {
+      "id": "purchase",
+      "label": "خرید",
+      "icon": "💳",
+      "color": "orange"
+    },
+    {
+      "id": "transactions",
+      "label": "تراکنش‌ها",
+      "icon": "🧾",
+      "color": "orange"
+    }
+  ],
+  "videoSection": {
+    "title": "ویدیو آموزشی"
+  },
+  "navigation": [
+    {
+      "id": "services",
+      "label": "خدمات",
+      "icon": "grid",
+      "path": "/services"
+    },
+    {
+      "id": "messages",
+      "label": "پیام‌ها",
+      "icon": "message",
+      "path": "/messages"
+    },
+    {
+      "id": "home",
+      "label": "خانه",
+      "icon": "home",
+      "path": "/"
+    }
+  ]
+}
