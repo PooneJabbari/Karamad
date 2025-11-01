@@ -32,8 +32,8 @@ export default function BottomNav() {
             <Link
               key={item.id}
               href={item.path}
-              className={`flex flex-col items-center justify-center py-2 px-4 relative ${
-                isActive && "border-orange-500 border-t-2"
+              className={`flex flex-col items-center justify-center py-2 px-4 relative w-full ${
+                isActive && "border-orange-500 border-t-4"
               }`}
             >
               <Icon
