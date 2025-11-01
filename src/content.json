@@ -62,30 +62,30 @@
     "title": "ویدیو آموزشی"
   },
   "pages": {
-    "services": {
-      "title": "خدمات",
-      "description": "صفحه خدمات"
+    "funds": {
+      "title": "صندوق‌ها",
+      "description": "صفحه صندوق‌ها"
     },
-    "messages": {
-      "title": "پیام‌ها",
-      "description": "صفحه پیام‌ها"
+    "investments": {
+      "title": "سرمایه‌ی من",
+      "description": "صفحه سرمایه‌ی من"
     }
   },
   "navigation": [
     {
-      "id": "services",
-      "label": "خدمات",
-      "path": "/services"
-    },
-    {
-      "id": "messages",
-      "label": "پیام‌ها",
-      "path": "/messages"
-    },
-    {
       "id": "home",
       "label": "خانه",
       "path": "/"
+    },
+    {
+      "id": "funds",
+      "label": "صندوق‌ها",
+      "path": "/funds"
+    },
+    {
+      "id": "investments",
+      "label": "سرمایه‌ی من",
+      "path": "/investments"
     }
   ]
 }
